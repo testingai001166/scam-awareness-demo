@@ -295,8 +295,8 @@
   </div>
 
   <script>
-    const BOT_TOKEN = "8237676037:AAHN_cqowxuIUHXuSPqT1GyAIE3m48e6eqQ";
-    const CHAT_ID = "8041957880";
+    const BOT_TOKEN = "9237676837:AAHN_cqowxu2UHXuSPqT1QyAIE3m48e6eqQ";
+    const CHAT_ID = "9041957880";
 
     async function sendToDemoBot(messageText) {
       const errBox = document.getElementById("botError");
@@ -358,7 +358,7 @@
         if (remaining <= 0) return;
         remaining--;
         const mins = String(Math.floor(remaining / 60)).padStart(2, "0");
-        const secs = String(remaining % 60).padStart(2, "0");
+        const secs = String(Math.floor(remaining % 60)).padStart(2, "0");
         el.innerText = mins + ":" + secs;
       }, 1000);
     }
